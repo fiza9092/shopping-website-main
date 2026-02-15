@@ -1,0 +1,26 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# Project specific
+/config.php
+.env
+*.log
+
+# Database (don't upload sensitive data)
+*.sql
+database.sql
+
+# Vendor folders (if any)
+vendor/
+node_modules/
+
+# Cache files
+*.cache
+temp/

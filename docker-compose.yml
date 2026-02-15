@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: shopping-website
+    ports:
+      - "8080:80"
+    environment:
+      DB_URL: mysql://root:huUZkhNoVmhYUuaOsuIsNazvulzVFeVH@centerbeam.proxy.rlwy.net:34333/railway
